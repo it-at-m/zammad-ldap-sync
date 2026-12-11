@@ -26,7 +26,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Advance Security Policy as Code
         uses: advanced-security/policy-as-code@v2.9.1
@@ -40,7 +40,7 @@ jobs:
     name: Maven Build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Setup Java 21
         uses: actions/setup-java@v4
         with:
@@ -65,7 +65,7 @@ jobs:
       packages: write
       id-token: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Download build-results
         uses: actions/download-artifact@v4
         with:
